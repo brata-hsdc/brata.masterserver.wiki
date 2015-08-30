@@ -46,6 +46,7 @@ We propose the following core labels.
 * **Additional Labels** - The following labels are required on an issue as-needed.
     * `duplicate` - The issue is being closed due to being a duplicate of another issue. The comments for the duplicate must reference the issue number to which this one is being closed. Also in the parent issue, reference the duplicate also.
     * `partial` - Used to indicate there is work involved in other repositories in order to complete the effort described in this issue. The related issues in the other repositories must also be marked `partial`, and the parent issue needs to reference the children.
+    * `design-required` - Needs up-front design and buy-in from the team for across teams before proceeding with implementation. For HMI changes, need to see mock-ups or screenshots.
     * `discuss internally` - Needs discussion within the team.
     * `discuss externally` - Needs discussion outside a single team.
     * `question` - Indicates someone has a question that impacts progress on this issue. It is recommended that these get addressed and discussed as soon as possible in order to unblock the individual asking the question.
