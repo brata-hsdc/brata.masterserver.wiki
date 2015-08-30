@@ -2,16 +2,59 @@
 
 Here is, we hope, just a small amount of process to help keep our brata-hsdc repositories organized.  Please read.  If you have any suggestions, they can be discussed in *`put link to issue here if you start one`*.
 
-## Issues
+# Issues
 Track your tasks, bugs, and features/enhancements with the GitHub issue tracking mechanism.  Older issues have been ported over from the Google Code site.  See below for how to handle them on GitHub.
 
-### General
+## General
 
 * Attach issues to the repository to which they pertain.
 * Create general issues in the `brata-hsdc/brata` repository.
 * Create issues that apply to more than one Brata subsystem in each repo, with the `partial` tag and a references to its sister issues.
 
-### Migrating Pre-existing Issues
+## References
+
+Please take advantage of cross-referencing related issues when needed.
+
+* In the same repository, this is done by typing `#issueNum`, where `issueNum` is the number of the related issue.
+* To reference an issue in another repository, this is done by typing `brata-hsdc/<reponame>#issueNum` in the comment.
+
+## Labels
+
+Labels are used to track issues. Once we establish a good set of working labels and have issues tagged to them, I recommend we don't delete any obsolete labels; instead, we establish a convention and rename labels to set a designated prefix to indicate they're obslete. Maybe `[OBE]` or `[obsolete]`.
+
+Initial uppercase labels are legacy labels imported from Google Code that no longer appear to be needed. Need to discuss and remove eventually.
+* `Component-...` - With GitHub we have issue trackers for each repository, so these tags are no longer necessary as we migrate open issues to their respective repositories.
+* `OS-...` - I really didn't see any need for these since we were tracking with the `Component-...` labels. I believe most of these were given to us by Google Code.
+
+### Core Labels
+
+We propose keeping the set of core labels consistent across all repositories.
+
+We propose the following core labels.
+
+* **Required Labels** - One label from each of these sets is required on every issue.
+    * `state...` - These labels need to be reviewed and agreed-upon for our workflow. We probably don't need all of these.
+        * `submitted` - All newly-created issues start in the `submitted` state and taken from there (unless someone demonstrates an easy way to search for issues that have no submitted label applied). Anything past this state needs to have an assignee set.
+        * `in analysis` - Indicates the issue requires investigation before a known fix can be implemented. (Need to discuss if we want to keep this state, or throw everything into `in work`.)
+        * `in work` - Indicates a known fix is currently being implemented.
+        * All others - Need to discuss and see what we want to do with these. Anything that has completed work for now should go into `in review` to mark the work is done until we decide what to do about the states.
+        * `type...` - Indicates the type of the issue.
+    * `priority...` - Supply this as a best guess when creating a new issue. Labels can be changed at any time as priorities shift. Note that `priority9-wont fix` effective puts the issue on **Hold** without interrupting the current state of the issue.
+        * Most issues should be `medium` priority unless there is a reason to go higher or lower.
+        * Anything that's `low`-priority is OK to slip to the next release, i.e. we can get by without it for the current year's challenge. This applies to any bells and whistles as well as anything with a known and documented workaround.
+    * `est ...h` - Estimates how much effort is required to work this issue. The best time to set this is when creating a new issue. No single issue should exceed 15 hours of estimated time.
+* **Additional Labels** - The following labels are required on an issue as-needed.
+    * `duplicate` - The issue is being closed due to being a duplicate of another issue. The comments for the duplicate must reference the issue number to which this one is being closed. Also in the parent issue, reference the duplicate also.
+    * `partial` - Used to indicate there is work involved in other repositories in order to complete the effort described in this issue. The related issues in the other repositories must also be marked `partial`, and the parent issue needs to reference the children.
+    * `discuss internally` - Needs discussion within the team.
+    * `discuss externally` - Needs discussion outside a single team.
+    * `question` - Indicates someone has a question that impacts progress on this issue. It is recommended that these get addressed and discussed as soon as possible in order to unblock the individual asking the question.
+    * `maintainability` - Indicates the existing implementation might work as-is, but could be improved to help future maintainers. Use this for issues against lack of commenting, code smells, and perhaps some documentation updates.
+    * `performance` - Indicates the existing implementation might work as-is, but its runtime can be improved or must be improved in order to meet the requirements of the current year's delivery.
+    * `security` - Indicates the existing implementation might work as-is, but might need improvement to enhance security.
+    * `usability` - Indicates the existing implementation might work as-is, but the human-machine interface (HMI) might need improvement.
+
+## Migrating Pre-existing Issues
 
 This pertains to pre-existing issues that were ported from the Google Code site. It could also apply
 to issues that would be more appropriately associated with a different repo from the one in which they
@@ -19,6 +62,4 @@ were created.
 
 * Create a new issue in the target repo, preferably with the same title as the original issue.
 * Add a comment in the original issue that points to the new issue.
-    * This is done by typing `brata-hsdc/<reponame>#issueNum` in the comment.
 * Start the new issue with a comment that points to the old issue.
-    * Again type `brata-hsdc/<reponame>#issueNum` in the comment.
