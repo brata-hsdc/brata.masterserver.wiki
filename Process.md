@@ -28,6 +28,39 @@ were created.
 * Add a comment in the original issue that points to the new issue.
 * Start the new issue with a comment that points to the old issue.
 
+## Issue Process
+
+Reference: https://guides.github.com/features/issues/
+
+Creating an issue:
+
+1. Press **New Issue**.
+1. Enter the title and comment. For defects, it helps to provide enough information so you don't get asked questions later, for instance including steps to reproduce the issue as well as anything significant about your situation such as running on a test system or your own personal development hardware.
+1. Click **Labels** on the right-hand side and select at least the following. (See below for more information on labels.)
+    * One `type` label.
+    * The `state00-submitted` label. (TODO: I don't like this because half the folks will set this and the other half will forget, so we need to figure out how to find issues without a `state` label anyway. Recommend deleting the state.)
+    * One `priority` label (generally `medium`).
+    * One `est` label.
+    * Briefly look through the remaining labels and apply any that are appropriate using the guidance below.
+1. Press **Submit new issue**.
+
+Working an issue:
+
+1. Modify the issue.
+1. Set the **Assignee** to yourself.
+1. Remove the `state00-submitted` label and apply the `state01-in analysis` or `state10-in work` label as appropriate (TODO).
+1. Briefly look through the remaining labels and apply any that are appropriate using the guidance below.
+1. Add an additional comment only if necessary.
+
+Completing an issue:
+
+1. Modify the issue.
+1. Remove the `state10-in work` label and apply the `state19-in review` label (TODO).
+1. Briefly look through the remaining labels and apply any that are appropriate using the guidance below.
+1. Add an additional comment only if necessary.
+
+TODO - how to test, etc.
+
 ## Labels
 
 Labels are used to track issues. Once we establish a good set of working labels and have issues tagged to them, I recommend we don't delete any obsolete labels; instead, we establish a convention and rename labels to set a designated prefix to indicate they're obslete. Maybe `[OBE]` or `[obsolete]`.
