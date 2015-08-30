@@ -1,24 +1,27 @@
-# HSDC Repository Maintenance and Upkeep
+HSDC Repository Maintenance and Upkeep
+======================================
 
 Here is, we hope, just a small amount of process to help keep our brata-hsdc repositories organized.  Please read.  If you have any suggestions, they can be discussed in *`put link to issue here if you start one`*.
 
-# Issues
+Issues
+-------
+
 Track your tasks, bugs, and features/enhancements with the GitHub issue tracking mechanism.  Older issues have been ported over from the Google Code site.  See below for how to handle them on GitHub.
 
-## General
+# General
 
 * Attach issues to the repository to which they pertain.
 * Create general issues in the `brata-hsdc/brata` repository.
 * Create issues that apply to more than one Brata subsystem in each repo, with the `partial` tag and a references to its sister issues.
 
-## References
+# References
 
 Please take advantage of cross-referencing related issues when needed.
 
 * In the same repository, this is done by typing `#issueNum`, where `issueNum` is the number of the related issue.
 * To reference an issue in another repository, this is done by typing `brata-hsdc/<reponame>#issueNum` in the comment.
 
-## Migrating Pre-existing Issues
+# Migrating Pre-existing Issues
 
 This pertains to pre-existing issues that were ported from the Google Code site. It could also apply
 to issues that would be more appropriately associated with a different repo from the one in which they
@@ -28,7 +31,7 @@ were created.
 * Add a comment in the original issue that points to the new issue.
 * Start the new issue with a comment that points to the old issue.
 
-## Issue Process
+# Issue Process
 
 Reference: https://guides.github.com/features/issues/
 
@@ -61,7 +64,7 @@ Completing an issue:
 
 TODO - how to test, etc.
 
-## Labels
+# Labels
 
 Labels are used to track issues. Once we establish a good set of working labels and have issues tagged to them, I recommend we don't delete any obsolete labels; instead, we establish a convention and rename labels to set a designated prefix to indicate they're obslete. Maybe `[OBE]` or `[obsolete]`.
 
@@ -69,7 +72,7 @@ Initial uppercase labels are legacy labels imported from Google Code that no lon
 * `Component-...` - With GitHub we have issue trackers for each repository, so these tags are no longer necessary as we migrate open issues to their respective repositories.
 * `OS-...` - I really didn't see any need for these since we were tracking with the `Component-...` labels. I believe most of these were given to us by Google Code.
 
-### Core Labels
+## Core Labels
 
 We propose keeping the set of core labels consistent across all repositories.
 
@@ -97,3 +100,14 @@ We propose the following core labels.
     * `performance` - Indicates the existing implementation might work as-is, but its runtime can be improved or must be improved in order to meet the requirements of the current year's delivery.
     * `security` - Indicates the existing implementation might work as-is, but might need improvement to enhance security.
     * `usability` - Indicates the existing implementation might work as-is, but the human-machine interface (HMI) might need improvement.
+
+Wiki
+----
+
+# Inline Images
+
+A couple observations until someone else tries and succeeds:
+
+* (TODO: Are we standardizing on graphml files for our sources?)
+* We can't link to images stored in the repository using relative paths; need to use absolute paths.
+* We can't link to SVG files; the graphml files need to be saved as PNG files to show up in the wiki.
