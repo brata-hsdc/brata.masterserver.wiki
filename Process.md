@@ -18,6 +18,16 @@ Please take advantage of cross-referencing related issues when needed.
 * In the same repository, this is done by typing `#issueNum`, where `issueNum` is the number of the related issue.
 * To reference an issue in another repository, this is done by typing `brata-hsdc/<reponame>#issueNum` in the comment.
 
+## Migrating Pre-existing Issues
+
+This pertains to pre-existing issues that were ported from the Google Code site. It could also apply
+to issues that would be more appropriately associated with a different repo from the one in which they
+were created.
+
+* Create a new issue in the target repo, preferably with the same title as the original issue.
+* Add a comment in the original issue that points to the new issue.
+* Start the new issue with a comment that points to the old issue.
+
 ## Labels
 
 Labels are used to track issues. Once we establish a good set of working labels and have issues tagged to them, I recommend we don't delete any obsolete labels; instead, we establish a convention and rename labels to set a designated prefix to indicate they're obslete. Maybe `[OBE]` or `[obsolete]`.
@@ -54,13 +64,3 @@ We propose the following core labels.
     * `performance` - Indicates the existing implementation might work as-is, but its runtime can be improved or must be improved in order to meet the requirements of the current year's delivery.
     * `security` - Indicates the existing implementation might work as-is, but might need improvement to enhance security.
     * `usability` - Indicates the existing implementation might work as-is, but the human-machine interface (HMI) might need improvement.
-
-## Migrating Pre-existing Issues
-
-This pertains to pre-existing issues that were ported from the Google Code site. It could also apply
-to issues that would be more appropriately associated with a different repo from the one in which they
-were created.
-
-* Create a new issue in the target repo, preferably with the same title as the original issue.
-* Add a comment in the original issue that points to the new issue.
-* Start the new issue with a comment that points to the old issue.
