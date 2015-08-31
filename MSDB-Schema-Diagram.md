@@ -16,6 +16,8 @@ A `Mentor` may be associated with more than one `Team`.
 The `Team` table holds one record for each team in the competition.  A `Team` may have more than one `Mentor`.
 A `Team` record holds identifying information for the team as well as competition-related information.  However, the intent is to keep most of the event related data separate from the `Team` table.  See `PiEvent`.
 
+The many-to-many relationship between `Team` and `Mentor` is implemented by a hidden join table that Django just takes care of automatically.
+
 ### PiStation
 The `PiStation` table holds information about the Raspberry Pi units that drive the different competition events.  There will be one `PiStation` record for each active Raspberry Pi unit.  There may be additional entries for RPi units that are not present.  The `PiStation` records could be extended to hold some status information or other data.
 
