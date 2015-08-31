@@ -3,25 +3,24 @@ HSDC Repository Maintenance and Upkeep
 
 Here is, we hope, just a small amount of process to help keep our brata-hsdc repositories organized.  Please read.  If you have any suggestions, they can be discussed in *`put link to issue here if you start one`*.
 
-Issues
--------
+# Issues
 
 Track your tasks, bugs, and features/enhancements with the GitHub issue tracking mechanism.  Older issues have been ported over from the Google Code site.  See below for how to handle them on GitHub.
 
-# General
+## General
 
 * Attach issues to the repository to which they pertain.
 * Create general issues in the `brata-hsdc/brata` repository.
 * Create issues that apply to more than one Brata subsystem in each repo, with the `partial` tag and a references to its sister issues.
 
-# References
+## References
 
 Please take advantage of cross-referencing related issues when needed.
 
 * In the same repository, this is done by typing `#issueNum`, where `issueNum` is the number of the related issue.
 * To reference an issue in another repository, this is done by typing `brata-hsdc/<reponame>#issueNum` in the comment.
 
-# Migrating Pre-existing Issues
+## Migrating Pre-existing Issues
 
 This pertains to pre-existing issues that were ported from the Google Code site. It could also apply
 to issues that would be more appropriately associated with a different repo from the one in which they
@@ -31,13 +30,14 @@ were created.
 * Add a comment in the original issue that points to the new issue.
 * Start the new issue with a comment that points to the old issue.
 
-# Issue Process
+## Issue Process
 
-References:
+### References:
+
 * https://guides.github.com/features/issues/
 * https://github.com/blog/1506-closing-issues-via-pull-requests
 
-Creating an issue:
+### Creating an issue:
 
 1. Press **New Issue**.
 1. Enter the title and comment. For defects, it helps to provide enough information so you don't get asked questions later, for instance including steps to reproduce the issue as well as anything significant about your situation such as running on a test system or your own personal development hardware.
@@ -48,7 +48,7 @@ Creating an issue:
     * Briefly look through the remaining labels and apply any that are appropriate using the guidance below.
 1. Press **Submit new issue**.
 
-Working an issue:
+### Working an issue:
 
 1. Modify the issue.
 1. Set the **Assignee** to yourself.
@@ -56,7 +56,7 @@ Working an issue:
 1. Briefly look through the remaining labels and apply any that are appropriate using the guidance below.
 1. Add an additional comment only if necessary.
 
-Completing an issue:
+### Completing an issue:
 
 1. Modify the issue.
 1. Remove the `state:2-in-work` label and apply the `state:3-resolved` label.
@@ -78,7 +78,7 @@ Initial uppercase labels are legacy labels imported from Google Code that no lon
 
 We propose keeping the set of core labels consistent across all repositories.
 
-We propose the following core labels.
+We propose the following core labels:
 
 * **Required Labels** - One label from each of these sets is required on every issue.
     * `state...` - These labels need to be reviewed and agreed-upon for our workflow. We probably don't need all of these.
@@ -102,10 +102,9 @@ We propose the following core labels.
     * `security` - Indicates the existing implementation might work as-is, but might need improvement to enhance security.
     * `usability` - Indicates the existing implementation might work as-is, but the human-machine interface (HMI) might need improvement.
 
-Wiki
-----
+# Wiki
 
-# Inline Images
+## Inline Images
 
 A couple observations until someone else tries and succeeds:
 
