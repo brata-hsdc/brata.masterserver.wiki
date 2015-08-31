@@ -41,7 +41,6 @@ Creating an issue:
 1. Enter the title and comment. For defects, it helps to provide enough information so you don't get asked questions later, for instance including steps to reproduce the issue as well as anything significant about your situation such as running on a test system or your own personal development hardware.
 1. Click **Labels** on the right-hand side and select at least the following. (See below for more information on labels.)
     * One `type` label.
-    * The `state00-submitted` label. (TODO: I don't like this because half the folks will set this and the other half will forget, so we need to figure out how to find issues without a `state` label anyway. Recommend deleting the state.)
     * One `priority` label (generally `medium`).
     * One `est` label.
     * Briefly look through the remaining labels and apply any that are appropriate using the guidance below.
@@ -51,18 +50,18 @@ Working an issue:
 
 1. Modify the issue.
 1. Set the **Assignee** to yourself.
-1. Remove the `state00-submitted` label and apply the `state01-in analysis` or `state10-in work` label as appropriate (TODO).
+1. Apply the `state:2-in-work` label.
 1. Briefly look through the remaining labels and apply any that are appropriate using the guidance below.
 1. Add an additional comment only if necessary.
 
 Completing an issue:
 
 1. Modify the issue.
-1. Remove the `state10-in work` label and apply the `state19-in review` label (TODO).
+1. Remove the `state:2-in-work` label and apply the `state:3-resolved` label.
 1. Briefly look through the remaining labels and apply any that are appropriate using the guidance below.
 1. Add an additional comment only if necessary.
-
-TODO - how to test, etc.
+1. TODO: Pull Request
+    * Needs to cover review, test, acceptance, and merge to **hsdc2016** integration branch?
 
 # Labels
 
@@ -80,12 +79,11 @@ We propose the following core labels.
 
 * **Required Labels** - One label from each of these sets is required on every issue.
     * `state...` - These labels need to be reviewed and agreed-upon for our workflow. We probably don't need all of these.
-        * `submitted` - All newly-created issues start in the `submitted` state and taken from there (unless someone demonstrates an easy way to search for issues that have no submitted label applied). Anything past this state needs to have an assignee set.
-        * `in analysis` - Indicates the issue requires investigation before a known fix can be implemented. (Need to discuss if we want to keep this state, or throw everything into `in work`.)
-        * `in work` - Indicates a known fix is currently being implemented.
-        * All others - Need to discuss and see what we want to do with these. Anything that has completed work for now should go into `in review` to mark the work is done until we decide what to do about the states.
-        * `type...` - Indicates the type of the issue.
-    * `priority...` - Supply this as a best guess when creating a new issue. Labels can be changed at any time as priorities shift. Note that `priority9-wont fix` effective puts the issue on **Hold** without interrupting the current state of the issue.
+        * (no state) - All newly-created issues start in the **submitted** state and taken from there. Anything past this state needs to have an assignee set.
+        * `in work` - Indicates the issue is being worked, whether it is currently under investigation or a known fix is being implemented.
+        * `resolved` - Indicates work has been completed and the author believes it will work. The Pull Request continues further work necessary prior to merging the code changes.
+    * `type...` - Indicates the type of the issue.
+    * `priority...` - Supply this as a best guess when creating a new issue. Labels can be changed at any time as priorities shift.
         * Most issues should be `medium` priority unless there is a reason to go higher or lower.
         * Anything that's `low`-priority is OK to slip to the next release, i.e. we can get by without it for the current year's challenge. This applies to any bells and whistles as well as anything with a known and documented workaround.
     * `est ...h` - Estimates how much effort is required to work this issue. The best time to set this is when creating a new issue. No single issue should exceed 15 hours of estimated time.
