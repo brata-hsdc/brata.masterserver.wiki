@@ -33,7 +33,9 @@ were created.
 
 # Issue Process
 
-Reference: https://guides.github.com/features/issues/
+References:
+* https://guides.github.com/features/issues/
+* https://github.com/blog/1506-closing-issues-via-pull-requests
 
 Creating an issue:
 
@@ -62,6 +64,7 @@ Completing an issue:
 1. Add an additional comment only if necessary.
 1. TODO: Pull Request
     * Needs to cover review, test, acceptance, and merge to **hsdc2016** integration branch?
+    * Specify the format of the Pull Request body. It must include the words "fixes #xxx" or "resolves #xxx" where xxx is the issue number. This will automatically close the issue when the Pull Request is merged into the default branch, which is now **hsdc2016** for each repo.
 
 # Labels
 
