@@ -55,13 +55,26 @@ were created.
 1. Apply the `state:2-in-work` label.
 1. Briefly look through the remaining labels and apply any that are appropriate using the guidance below.
 1. Add an additional comment only if necessary.
+1. Clone the repository if you have not done so already. See **Listing 1** below for example commands.
+1. Create an issue branch for your issue and switch to it with `git checkout -b`. This branch is local to your clone, so it will not appear on the GitHub repository browser.
+1. Work the issue. Commit changes as you go.
+1. When you have fixed the issue, commit changes with the following commit message: `Fixed Issue #nn` This format is important for GitHub to track commits to automatically close issues.
+
+**Listing 1**: Example commands to set up for working Issue 9876.
+```
+$ git clone https://github.com/brata-hsdc/brata.masterserver.git
+$ git checkout -b fix_pebkac_error_issue9876
+$ nano -w path/to/file.txt
+$ git add path/to/file.txt
+$ git commit -m 'Fixed Issue #9876: Added else case.'
+```
 
 ### Completing an issue:
 
 1. Modify the issue.
 1. Remove the `state:2-in-work` label and apply the `state:3-resolved` label.
 1. Briefly look through the remaining labels and apply any that are appropriate using the guidance below.
-1. Add an additional comment only if necessary.
+1. Add any additional comments as necessary.
 1. TODO: Pull Request
     * Needs to cover review, test, acceptance, and merge to **hsdc2016** integration branch?
     * Specify the format of the Pull Request body. It must include the words "fixes #xxx" or "resolves #xxx" where xxx is the issue number. This will automatically close the issue when the Pull Request is merged into the default branch, which is now **hsdc2016** for each repo.
