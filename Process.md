@@ -56,28 +56,45 @@ were created.
 1. Briefly look through the remaining labels and apply any that are appropriate using the guidance below.
 1. Add an additional comment only if necessary.
 1. Clone the repository if you have not done so already. See **Listing 1** below for example commands.
+1. Configure your name, e-mail, and push.default as shown in **Listing 1** if not already done.
 1. Create an issue branch for your issue and switch to it with `git checkout -b`. This branch is local to your clone, so it will not appear on the GitHub repository browser.
-1. Work the issue. Commit changes as you go.
-1. When you have fixed the issue, commit changes with the following commit message: `Fixed Issue #nn` This format is important for GitHub to track commits to automatically close issues.
+1. Work the issue. Commit and push changes as you go.
+1. When you have fixed the issue, commit changes with the following commit message: `Fixed Issue #nn` This format is important for GitHub to track commits to automatically close issues. (TODO: This might not be necessary here because we supply a comment for the pull request as well. If we don't need this, then remove from Listing 1 as well.)
+1. Test your changes sufficiently to make sure they work.
 
 **Listing 1**: Example commands to set up for working Issue 9876.
 ```
 $ git clone https://github.com/brata-hsdc/brata.masterserver.git
+$ git config --global user.name "John Doe"
+$ git config --global user.email johndoe@example.com
+$ git config --global push.default current
 $ git checkout -b fix_pebkac_error_issue9876
 $ nano -w path/to/file.txt
 $ git add path/to/file.txt
 $ git commit -m 'Fixed Issue #9876: Added else case.'
+$ git push origin
+$ nano -w path/to/file.txt
+$ git add path/to/file.txt
+$ git commit -m 'Fixed Issue #9876: Forgot a comma.'
+$ git push origin
 ```
 
 ### Completing an issue:
 
-1. Modify the issue.
+1. Edit the issue in the issue tracker.
 1. Remove the `state:2-in-work` label and apply the `state:3-resolved` label.
 1. Briefly look through the remaining labels and apply any that are appropriate using the guidance below.
 1. Add any additional comments as necessary.
-1. TODO: Pull Request
-    * Needs to cover review, test, acceptance, and merge to **hsdc2016** integration branch?
-    * Specify the format of the Pull Request body. It must include the words "fixes #xxx" or "resolves #xxx" where xxx is the issue number. This will automatically close the issue when the Pull Request is merged into the default branch, which is now **hsdc2016** for each repo.
+1. In the repository browser, switch to your issue branch.
+1. Press the green *Compare & pull request** button.
+1. Supply a comment in the following format before creating the pull request: `Fixed Issue #<nn>: <summarize changes>` This format is important for GitHub to track commits to automatically close issues.
+1. Review your own changes to make sure you're happy with them.
+    * Proofread commit messages.
+    * Check file headers.
+    * Ensure you don't have any sensitive words.
+1. Press the green **Create pull request** button.
+1. Wait for folks to review the pull request. Incorporate review comments as they come up on the same issue branch. Additional commits that are pushed will automatically be added to the pull request.
+1. Move onto the next issue and let the integration branch maintainer pull your branch.
 
 # Labels
 
