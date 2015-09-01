@@ -32,11 +32,11 @@ were created.
 
 # Issue Process
 
-Moved [here](../Quick-Start).
+Moved [here](Quick-Start).
 
 # Labels
 
-Moved [here](../Labels).
+Moved [here](Labels).
 
 # Wiki
 
