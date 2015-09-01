@@ -66,7 +66,7 @@ Completing an Issue
 1. Add any additional comments as necessary.
 1. In the repository browser, switch to your issue branch.
 1. Press the green *Compare & pull request** button.
-1. Supply a comment in the following format before creating the pull request: `Fixed Issue #<nn>: <summarize changes>` This format is important for GitHub to track commits to automatically close issues.
+1. Supply a comment in the format shown in **Listing 2** below before creating the pull request. This format is important for GitHub to track commits to automatically close issues, and also to notify the correct reviewers that a pull request is available.
 1. Review your own changes to make sure you're happy with them.
     * Proofread commit messages.
     * Check file headers.
@@ -74,3 +74,10 @@ Completing an Issue
 1. Press the green **Create pull request** button.
 1. Wait for folks to review the pull request. Incorporate review comments as they come up on the same issue branch. Additional commits that are pushed will automatically be added to the pull request.
 1. Move onto the next issue and let the integration branch maintainer pull your branch.
+
+**Listing 2**: Example pull request comment
+```
+Fixed Issue #9876: Corrected LCD timeout error. We were using the wrong Adafruit source file.
+
+/cc @brata-hsdc/ms-devs, @meanmon13
+```
