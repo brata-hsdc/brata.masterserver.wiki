@@ -7,8 +7,8 @@ Please read this note on our [[Process]], before you make a mess.
 Doc | Description
 ----|------------
 [[MSDB Schema Diagram]] | Graphical view of the database structure
-[MS Message Summary](../../blob/first_rest_thread_issue13/transition/ms_message_summary.md) | Quick reference for BRATA messages, Station messages, and MS Admin URLs
-[MS Web Service Interface](../../blob/first_rest_thread_issue13/transition/ms_interface.md) | A longer document describing the various messages the MS can handle, but also probably less up-to-date
+[MS Message Summary](../blob/first_rest_thread_issue13/transition/ms_message_summary.md) | Quick reference for BRATA messages, Station messages, and MS Admin URLs
+[MS Web Service Interface](../blob/first_rest_thread_issue13/transition/ms_interface.md) | A longer document describing the various messages the MS can handle, but also probably less up-to-date
 
 ## Usage Docs
 
