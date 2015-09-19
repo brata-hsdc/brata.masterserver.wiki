@@ -1,6 +1,6 @@
 This is the schema for the **msdb** (Master Server Database):
 
-![Diagram of MSDB Schema](../blob/first_rest_thread_issue13/transition/generated/msdb_schema_diagram.png)
+![Diagram of MSDB Schema](https://github.com/brata-hsdc/brata.masterserver/blob/first_rest_thread_issue13/transition/generated/msdb_schema_diagram.png)
 
 ## Explanation
 
