@@ -89,13 +89,18 @@ Completing an Issue
 $ git checkout hsdc2016
 $ git pull --rebase
 $ git checkout <your-branch>
-$ git rebase master
+$ git rebase hsdc2016
 ```
 
-**Listing 3**: Sqashing Commits
+**Listing 3**: Squashing Commits
 ```
 $ echo --- Determine the number of commits on your branch
-$ git log master..<your-branch> --oneline | wc -l
+$ git log hsdc2016..<your-branch> --oneline | wc -l
+$ echo --- The next command will bring up a text editor; change
+$ echo     1st "pick" to "reword", change 2nd and subsequent
+$ echo     "pick" to "squash" or "fixup" as appropriate. Save
+$ echo     and exit. Then see Listing 4 when prompted for new
+$ echo     commit comment.
 $ git rebase --interactive HEAD~<number-of-commits>
 ```
 
