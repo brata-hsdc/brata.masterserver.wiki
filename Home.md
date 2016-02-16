@@ -15,6 +15,7 @@ Doc | Description
 Doc | Description
 ----|------------
 [ReadMe](../blob/hsdc2016/README.md) | Installation instructions for the Master Server
+[Database Initialization](../blob/hsdc2016/transition/msdb_database_initialization.md) | Setup and maintenance instructions for the MS database
 
 ## Process Docs
 
