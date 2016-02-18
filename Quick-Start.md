@@ -114,7 +114,7 @@ Fixed Issue #9876: Corrected LCD timeout error. We were using the wrong Adafruit
 Miscellaneous Git Notes
 -----------------------
 
-## Delete local branch and replace with branch from remote repository
+### Delete local branch and replace with branch from remote repository
 
 You can do this if you really mess up a merge and want to reset so you can try it again.  This procedure renames the branch you want to delete (**mybranch**), creates a new one, updates it from **origin**, then deletes the renamed one (once you are sure that the results are what you wanted).
 ```sh
